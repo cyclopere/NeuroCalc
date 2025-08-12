@@ -1,18 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "2t7t8KCmfQU=",
+  "dgSpecHash": "jWHrMMlNqnl+yos8ZJ9KEmew1jvG4/YpSFCSvASShrBz9THN0x28HcPVrb83PqToP9vIi0D+WIfoJuxFiyb70A==",
   "success": true,
-  "projectFilePath": "c:\\Users\\cyclo\\Cursor projects\\NeuroCalc\\NeuroCalc\\NeuroCalc.csproj",
+  "projectFilePath": "/workspace/NeuroCalc/NeuroCalc.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\cyclo\\.nuget\\packages\\accord\\3.8.0\\accord.3.8.0.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\accord.genetic\\3.8.0\\accord.genetic.3.8.0.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\accord.math\\3.8.0\\accord.math.3.8.0.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\accord.neuro\\3.8.0\\accord.neuro.3.8.0.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\accord.statistics\\3.8.0\\accord.statistics.3.8.0.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\cyclo\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+    "/home/ubuntu/.nuget/packages/accord/3.8.0/accord.3.8.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/accord.genetic/3.8.0/accord.genetic.3.8.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/accord.math/3.8.0/accord.math.3.8.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/accord.neuro/3.8.0/accord.neuro.3.8.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/accord.statistics/3.8.0/accord.statistics.3.8.0.nupkg.sha512"
   ],
   "logs": []
 }
