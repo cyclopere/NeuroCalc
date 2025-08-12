@@ -1,23 +1,46 @@
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.Genetic.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.Math.Core.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.Math.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.Statistics.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\NeuroCalc.exe
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.dll.config
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\NeuroCalc.deps.json
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\NeuroCalc.runtimeconfig.json
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\NeuroCalc.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\NeuroCalc.pdb
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\bin\Debug\net6.0\Accord.Neuro.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.csproj.AssemblyReference.cache
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.AssemblyInfoInputs.cache
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.AssemblyInfo.cs
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.csproj.CoreCompileInputs.cache
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.csproj.Up2Date
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\refint\NeuroCalc.dll
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.pdb
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\NeuroCalc.genruntimeconfig.cache
-C:\Users\cyclo\Cursor projects\NeuroCalc\NeuroCalc\obj\Debug\net6.0\ref\NeuroCalc.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.Genetic.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.Math.Core.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.Math.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.Statistics.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/NeuroCalc.exe
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.dll.config
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/NeuroCalc.deps.json
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/NeuroCalc.runtimeconfig.json
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/NeuroCalc.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/NeuroCalc.pdb
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/bin/Debug/net6.0/Accord.Neuro.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.AssemblyReference.cache
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.AssemblyInfoInputs.cache
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.AssemblyInfo.cs
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.CoreCompileInputs.cache
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.Up2Date
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/refint/NeuroCalc.dll
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.pdb
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/NeuroCalc.genruntimeconfig.cache
+C:/Users/cyclo/Cursor projects/NeuroCalc/NeuroCalc/obj/Debug/net6.0/ref/NeuroCalc.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/NeuroCalc
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.dll.config
+/workspace/NeuroCalc/bin/Debug/net6.0/NeuroCalc.deps.json
+/workspace/NeuroCalc/bin/Debug/net6.0/NeuroCalc.runtimeconfig.json
+/workspace/NeuroCalc/bin/Debug/net6.0/NeuroCalc.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/NeuroCalc.pdb
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.Genetic.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.Math.Core.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.Math.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.Neuro.dll
+/workspace/NeuroCalc/bin/Debug/net6.0/Accord.Statistics.dll
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.AssemblyReference.cache
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.AssemblyInfoInputs.cache
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.AssemblyInfo.cs
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.CoreCompileInputs.cache
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.csproj.CopyComplete
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.dll
+/workspace/NeuroCalc/obj/Debug/net6.0/refint/NeuroCalc.dll
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.pdb
+/workspace/NeuroCalc/obj/Debug/net6.0/NeuroCalc.genruntimeconfig.cache
+/workspace/NeuroCalc/obj/Debug/net6.0/ref/NeuroCalc.dll
